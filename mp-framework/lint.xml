@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <issue id="UnusedResources">
+        <!-- Ignore Phrase strings that are currently / still unused -->
+        <ignore regexp=".*/strings.xml" />
+    </issue>
+    <issue id="TrustAllX509TrustManager">
+        <ignore regexp=".*/klogging-jvm-.*" />
+    </issue>
+</lint>

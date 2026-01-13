@@ -1,0 +1,20 @@
+# gradle related ignore
+.gradle
+build
+build/*
+doc
+local.properties
+apk.properties
+
+# always keep everything underneath src, everywhere
+!**/src/**/*
+
+# android studio / Intellij IDEA
+.idea
+*.iml
+.kotlin
+
+*.exec
+*.hprof
+
+.DS_store

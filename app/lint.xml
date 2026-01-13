@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Makes issues with unrelated files in Gradle cache -->
+    <issue id="TrustAllX509TrustManager" severity="ignore" />
+    <!-- Ignore missing translations as these are handled by Phrase -->
+    <issue id="MissingTranslation" severity="ignore" />
+    <issue id="UnusedResources">
+        <!-- Ignore unused resources issues stemming from framework dependencies -->
+        <ignore regexp=".*/framework/.*" />
+        <!-- Ignore Phrase strings that are currently / still unused -->
+        <ignore regexp=".*/strings.xml" />
+    </issue>
+</lint>
